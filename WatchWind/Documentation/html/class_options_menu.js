@@ -1,0 +1,25 @@
+var class_options_menu =
+[
+    [ "ChangeQuality", "class_options_menu.html#ae1c3a084b93e1c86f178d340ed5a3f1c", null ],
+    [ "IsOpen", "class_options_menu.html#aaca30e3d4fa167735db4cb56ea3eba9f", null ],
+    [ "QuitGame", "class_options_menu.html#a8827c9463cbb66458122f5998d4d55ff", null ],
+    [ "Recalibrate", "class_options_menu.html#aa92153d3e66d84b26b87ee3f08de6810", null ],
+    [ "Start", "class_options_menu.html#aa4b4c49e85d15b68bf68205ba187817b", null ],
+    [ "Update", "class_options_menu.html#a8f42cd2ef7ed02a17c7a74eba5e8f586", null ],
+    [ "UpdateAll", "class_options_menu.html#a235783daa45982e249491fb0f7afddd9", null ],
+    [ "UpdateMusic", "class_options_menu.html#ae8ea618b62dcd9dc1665f4bf78bc9337", null ],
+    [ "UpdateSfx", "class_options_menu.html#a5399c7db67eeef4162198a094818556f", null ],
+    [ "allSlider", "class_options_menu.html#adb7dfdd059c94bdc5a180dcebef82dd6", null ],
+    [ "allTxt", "class_options_menu.html#a463c376dc0d6b3c305164196e9b946b7", null ],
+    [ "audioMixer", "class_options_menu.html#a4193226c86c63ce39340f40b75deae64", null ],
+    [ "calibration", "class_options_menu.html#aba773f6882e4dc32bcf81aac1ee5f2f5", null ],
+    [ "musicSlider", "class_options_menu.html#a352a99e2750bf29e39b77e008b89de79", null ],
+    [ "musicTxt", "class_options_menu.html#aba8c2ec5d482ed1c99b36afb2baff268", null ],
+    [ "open", "class_options_menu.html#a31df11aceca3d58f598cf39156c0050e", null ],
+    [ "optionsLeft", "class_options_menu.html#a5bd7208273e569f64e8ecd10f0c244a9", null ],
+    [ "optionsRight", "class_options_menu.html#adccd325a94be410e29bc919803b1d508", null ],
+    [ "player", "class_options_menu.html#abdd3aa6743d2dbee3a922e0a9a7d0df6", null ],
+    [ "quality", "class_options_menu.html#a1e790e2a0c1f45611bcdf9d8f9c3c3b6", null ],
+    [ "sfxSlider", "class_options_menu.html#ac04e211731d45f679745f478444ff02a", null ],
+    [ "sfxTxt", "class_options_menu.html#abe814894a540de4b26d9f49a85f38bee", null ]
+];

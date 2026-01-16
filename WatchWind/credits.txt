@@ -1,0 +1,25 @@
+Textures:
+https://texturelabs.org
+
+Sound Effects:
+https://pixabay.com
+
+Unity Asset Store:
+
+
+
+
+10 Skybox Set 
+rpgwhitelock (assetstore.unity.com/publishers/3830)
+
+Milky Way Skybox
+Adam Bielecki  (assetstore.unity.com/publishers/1103)
+
+Clock Model
+Webcadabra  (assetstore.unity.com/publishers/9123)
+
+Robot Sphere 
+Razgrizzz Demon (assetstore.unity.com/publishers/27109)
+
+Nature Materials
+Nobiax / Yughues (assetstore.unity.com/publishers/4986)

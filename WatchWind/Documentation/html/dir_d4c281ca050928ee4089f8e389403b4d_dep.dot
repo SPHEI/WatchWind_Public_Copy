@@ -1,0 +1,12 @@
+digraph "C:/Users/Jaycoube/Desktop/projects/Thesis/Assets/Code/Level Gimmicks/Level 5"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  subgraph clusterdir_f6014e2f67944f6ac1f1f8124ecc7b35 {
+    graph [ bgcolor="#ebeff7", pencolor="grey50", label="Level Gimmicks", fontname=Helvetica,fontsize=10 style="filled,dashed", URL="dir_f6014e2f67944f6ac1f1f8124ecc7b35.html",tooltip=""]
+  dir_d4c281ca050928ee4089f8e389403b4d [label="Level 5", fillcolor="#ebeff7", color="grey25", style="filled,bold", URL="dir_d4c281ca050928ee4089f8e389403b4d.html",tooltip=""];
+  }
+}

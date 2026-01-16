@@ -1,0 +1,21 @@
+digraph "C:/Users/Jaycoube/Desktop/projects/Thesis/Assets/Code"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  subgraph clusterdir_84bbf7b3c7f28a5a18725745e1505219 {
+    graph [ bgcolor="#ebeff7", pencolor="grey25", label="Assets", fontname=Helvetica,fontsize=10 style="filled,dashed", URL="dir_84bbf7b3c7f28a5a18725745e1505219.html",tooltip=""]
+  subgraph clusterdir_ef503492a2ca03afc2eeb3652af13d02 {
+    graph [ bgcolor="#ebeff7", pencolor="grey25", label="", fontname=Helvetica,fontsize=10 style="filled,bold", URL="dir_ef503492a2ca03afc2eeb3652af13d02.html",tooltip=""]
+    dir_ef503492a2ca03afc2eeb3652af13d02 [shape=plaintext, label="Code"];
+  dir_936a98ae6cd45c83f1a8781cfb1bc621 [label="Event Functions", fillcolor="#9aaed6", color="grey25", style="filled", URL="dir_936a98ae6cd45c83f1a8781cfb1bc621.html",tooltip=""];
+  dir_f6014e2f67944f6ac1f1f8124ecc7b35 [label="Level Gimmicks", fillcolor="#9aaed6", color="grey25", style="filled", URL="dir_f6014e2f67944f6ac1f1f8124ecc7b35.html",tooltip=""];
+  dir_c8a3ec2430e54abd68744af8f522c99c [label="Player", fillcolor="#9aaed6", color="grey25", style="filled", URL="dir_c8a3ec2430e54abd68744af8f522c99c.html",tooltip=""];
+  dir_65bb106843c9d55853c8242609a7ccb5 [label="Scene Loading", fillcolor="#9aaed6", color="grey25", style="filled", URL="dir_65bb106843c9d55853c8242609a7ccb5.html",tooltip=""];
+  dir_fb85964ec7afac89d366e4b1b6ee75a7 [label="Temporal Objects", fillcolor="#9aaed6", color="grey25", style="filled", URL="dir_fb85964ec7afac89d366e4b1b6ee75a7.html",tooltip=""];
+  dir_1d817b9f12e8054a2b869f4a64c155cf [label="Watch", fillcolor="#9aaed6", color="grey25", style="filled", URL="dir_1d817b9f12e8054a2b869f4a64c155cf.html",tooltip=""];
+  }
+  }
+}
